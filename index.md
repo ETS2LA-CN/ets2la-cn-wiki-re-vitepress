@@ -50,9 +50,11 @@ features:
 ## 第三方服务
 
 > [!CAUTION] 错误
-> 所有人在未取得ETS2LA国内镜像站运营者 **晚安(邮箱：support@ets2la.cn)** 同意的情况下均不得将任何关于 ETS2LA国内镜像站 的任何链接/地址用于第三方服务（包括但不限于[SimHub](https://www.simhubdash.com/)、二此开发客户端）
+> 所有人在未取得ETS2LA国内镜像站运营者 **晚安(邮箱：support@ets2la.cn)** 同意的情况下均不得将任何关于 ETS2LA国内镜像站 的任何链接/地址用于第三方服务（包括但不限于[SimHub](https://www.simhubdash.com/)）
 >
 > 如果你确实需要在第三方应用中使用 ETS2LA相关的链接/地址，请自行部署或咨询 **晚安(邮箱：support@ets2la.cn)** 进行付费服务
+>
+> 如果你使用AI对客户端进行二次开发，请不要使用由国内镜像提供的api。
 
 ## 服务状态
 
